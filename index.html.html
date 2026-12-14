@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Research</title>
+<meta name="description" content="Research homepage of Your Name">
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --text: #1d2327;
+    --muted: #5b666d;
+    --accent: #1f5f8b;
+    --line: #dfe3e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181b;
+      --text: #e6eaec;
+      --muted: #9aa6ad;
+      --accent: #7fb6dc;
+      --line: #2a3237;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 .25rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1.3rem; margin: 3rem 0 1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
+  .tagline { color: var(--muted); margin: 0 0 1.5rem; font-size: 1.1rem; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-bottom: 2rem; font-family: system-ui, sans-serif; font-size: .95rem; }
+  ul.papers { list-style: none; padding: 0; margin: 0; }
+  ul.papers li { margin-bottom: 1.4rem; }
+  .title { font-weight: bold; }
+  .meta { color: var(--muted); font-size: .95rem; }
+  .links { font-family: system-ui, sans-serif; font-size: .9rem; }
+  footer { margin-top: 4rem; color: var(--muted); font-family: system-ui, sans-serif; font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Phillip S. DeJesse</h1>
+    <p class="tagline">Senior at West Texas A&M University, Bachelor of Science in Mathematics</p>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+    Hello, my name is Phillip DeJesse. I am a mathematics student finishing up my undergraduate     degree at West Texas A&M University this coming spring. After I graduate I plan to get my Ph.D. in abtract algebra. 
+    </p>
+  </section>
+
+
+  <section id="research">
+    <h2>Research interests</h2>
+    <p>
+      Undergraduate research was conducted on the topic of Cayley graphs. More specifically, an applicaiton of graph theory onto finite cyclic groups. For future research I want to explore more topics in abstract algebra, perhaps diving deeper in to Cayley graphs to explore infinite abelian groups. I also very excited for the possiblities that AI is bringing to the field of pure math. I look forward to using these tools to great extent when pursuing my PhD.
+    </p>
+  </section>
+
+  <section id="theses">
+    <h2>Theses</h2>
+    <ul class="papers">
+      <li>
+        <div class="title">Investigations Into Cayley Graphs Under Finite Cyclic Groups</div>
+        <div class="meta">Undergraduate Capstone, West Texas A&M University, 2026. Advisor: Sulin Song, Ph. D.</div>
+        <div class="links"><a href="Capstone_Final_Report.pdf">Written Report</a> &nbsp; </div> <div class="links"><a href="Capstone_Poster.pdf">Poster</a></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      <a href="mailto:you@example.edu">phillipdejesse@gmail.com</a><br>
+    </p>
+  </section>
+
+  <footer>&copy; 2026 Phillip S. DeJesse</footer>
+
+</main>
+</body>
+</html>
